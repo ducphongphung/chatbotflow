@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chatbot - Trợ lý thông minh</title>
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background hiệu ứng gradient động -->
+    <div class="bg-gradient-glow"></div>
+
+    <div class="chat-container">
+        <!-- Header -->
+        <header class="chat-header">
+            <div class="header-left">
+                <div class="bot-avatar">
+                    <i data-lucide="bot" class="avatar-icon"></i>
+                </div>
+                <div class="bot-info">
+                    <h1>Gemini AI Assistant</h1>
+                    <div class="status-indicator">
+                        <span class="dot pulse"></span>
+                        <span class="status-text">Online</span>
+                    </div>
+                </div>
+            </div>
+            <div class="header-right">
+                <button class="icon-btn" id="clear-btn" title="Xóa lịch sử chat">
+                    <i data-lucide="trash-2"></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- Message Body -->
+        <main class="chat-messages" id="chat-messages">
+            <!-- Tin nhắn chào mừng -->
+            <div class="message bot-message">
+                <div class="message-avatar">
+                    <i data-lucide="bot"></i>
+                </div>
+                <div class="message-content">
+                    <p>Xin chào! Tôi là trợ lý AI thông minh sử dụng Gemini. Bạn cần tôi giúp gì hôm nay?</p>
+                </div>
+            </div>
+        </main>
+
+        <!-- Input Section -->
+        <footer class="chat-input-area">
+            <form id="chat-form" class="chat-form">
+                <textarea 
+                    id="user-input" 
+                    placeholder="Nhập tin nhắn của bạn ở đây..." 
+                    rows="1" 
+                    required
+                ></textarea>
+                <button type="submit" class="send-btn" id="send-btn" disabled>
+                    <i data-lucide="send-horizontal"></i>
+                </button>
+            </form>
+        </footer>
+    </div>
+
+    <!-- Khởi tạo Lucide Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+    <script src="app.js"></script>
+</body>
+</html>
